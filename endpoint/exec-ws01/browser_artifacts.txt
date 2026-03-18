@@ -1,0 +1,11 @@
+Browser triage notes
+Host: exec-ws01
+User: a.romero
+
+Observed access times:
+- Chrome Cookies DB last access: 2026-06-02 14:23 UTC
+- Chrome Local State last access: 2026-06-02 14:23 UTC
+- Slack local storage last access: 2026-06-02 14:23 UTC
+
+Note:
+No raw browser files preserved in this bundle. Triage collector recorded access timestamps only.

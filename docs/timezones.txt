@@ -1,0 +1,5 @@
+2026-05 to 2026-06 timezone mapping
+- UTC: identity/, cloud/, some network/
+- America/Los_Angeles (PDT, UTC-7): Outlook display fragments
+- America/New_York (EDT, UTC-4): linux/bastion-01/*
+Use explicit normalization before building a timeline.

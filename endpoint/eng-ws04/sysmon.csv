@@ -1,0 +1,5 @@
+UtcTime,EventID,Image,ParentImage,CommandLine,User,DestinationIp,DestinationPort,TargetObject,Details
+2026-05-24 18:31:02.111,1,C:\Program Files\Git\bin\bash.exe,C:\Windows\explorer.exe,"bash.exe",FINTECH\d.chen,,,,
+2026-05-24 18:31:15.440,1,C:\Windows\System32\OpenSSH\ssh.exe,C:\Program Files\Git\bin\bash.exe,"ssh -i C:\Users\d.chen\.ssh\id_rsa deploy@bastion-01",FINTECH\d.chen,,,,
+2026-05-24 18:31:17.201,3,C:\Windows\System32\OpenSSH\ssh.exe,,"ssh ...",FINTECH\d.chen,10.20.2.19,22,,
+2026-05-24 18:33:11.802,11,C:\Program Files\Git\bin\git.exe,,"git.exe clone git@gitlab.fintech.example:infra/infra-core.git",FINTECH\d.chen,,,C:\Users\d.chen\src\infra-core,

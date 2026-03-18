@@ -1,0 +1,2 @@
+timestamp,sourceIp,roleArn,userAgent
+2026-06-02T14:27:11Z,198.51.100.77,arn:aws:iam::784512309876:role/ci-deploy-prod,aws-cli/2.15

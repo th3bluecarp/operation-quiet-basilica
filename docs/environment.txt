@@ -1,0 +1,23 @@
+Environment summary
+
+Timezone notes:
+- Windows endpoint telemetry is UTC
+- Linux bastion logs are America/New_York local time (UTC-4 during incident)
+- Okta, GitLab, Slack, CloudTrail are UTC
+- Outlook fragment times are local user display time (Pacific Daylight Time) unless full header says otherwise
+
+Key systems:
+- exec-ws01: Windows 11 Enterprise, executive assistant workstation, user a.romero
+- eng-ws04: Windows 11 Enterprise, platform engineer workstation, user d.chen
+- bastion-01: Ubuntu 22.04 SSH bastion
+- runner-02: GitLab CI runner host
+- Okta SSO for Slack, GitLab, AWS console, VPN portal
+- AWS used for production and CI/CD
+- GitLab hosts infra-core and service repos
+- Slack used for executive and finance communications
+- Confluence hosts internal runbooks and onboarding docs
+
+Known legitimate activity during collection window:
+- Finance requested updated ACH instructions from multiple vendors the week of 2026-05-06
+- Infra team was rotating some CI deploy keys on 2026-05-29
+- Security team ran a ransomware tabletop/lab on 2026-06-16 on a non-production endpoint

@@ -1,0 +1,8 @@
+Startup locations snapshot
+- HKCU\Software\Microsoft\Windows\CurrentVersion\Run
+    OneNote Sync = C:\Users\a.romero\AppData\Local\OneNoteSync\OneNoteSync.exe --background
+
+- Startup folder
+    C:\Users\a.romero\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\OneNote Sync.lnk
+
+No services or scheduled tasks observed in this endpoint snapshot.

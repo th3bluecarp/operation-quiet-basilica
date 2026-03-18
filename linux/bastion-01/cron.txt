@@ -1,0 +1,5 @@
+# /etc/crontab
+SHELL=/bin/sh
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# no custom root cron entries observed in snapshot

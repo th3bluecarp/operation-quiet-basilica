@@ -1,0 +1,6 @@
+Selected identities
+- Ana Romero (a.romero): Executive assistant, access to executive calendars and vendor finance email chains
+- David Chen (d.chen): Platform engineer, access to bastion-01 and GitLab infra repos
+- svc-runner-ci: GitLab runner service identity
+- svc-aws-deploy: AWS deployment identity
+- bastion deploy account: used by engineers to relay approved artifacts

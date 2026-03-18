@@ -1,0 +1,10 @@
+UtcTime,EventID,Image,ParentImage,CommandLine,User,DestinationIp,DestinationPort,TargetObject,Details
+2026-06-02 14:22:11.019,1,C:\Users\a.romero\AppData\Local\OneNoteSync\OneNoteSync.exe,C:\Windows\explorer.exe,"OneNoteSync.exe --background",FINTECH\a.romero,,,,
+2026-06-02 14:22:16.400,3,C:\Users\a.romero\AppData\Local\OneNoteSync\OneNoteSync.exe,,"OneNoteSync.exe --background",FINTECH\a.romero,198.51.100.44,443,,
+2026-06-02 14:23:03.881,1,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,C:\Users\a.romero\AppData\Local\OneNoteSync\OneNoteSync.exe,"powershell.exe -nop -c Compress-Archive -Path C:\Users\a.romero\AppData\Roaming\Slack\storage,C:\Users\a.romero\AppData\Local\Google\Chrome\User Data\Default\Network\Cookies -DestinationPath C:\Users\a.romero\AppData\Local\Temp\cache.zip -Force",FINTECH\a.romero,,,,
+2026-06-02 14:23:28.991,11,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,,"powershell.exe ...",FINTECH\a.romero,,,C:\Users\a.romero\AppData\Local\Temp\cache.zip,
+2026-06-02 14:24:11.004,1,C:\Windows\System32\OpenSSH\ssh.exe,C:\Users\a.romero\AppData\Local\OneNoteSync\OneNoteSync.exe,"ssh -i C:\Users\Public\id_rsa deploy@bastion-01",FINTECH\a.romero,,,,
+2026-06-02 14:25:44.771,22,C:\Users\a.romero\AppData\Local\OneNoteSync\OneNoteSync.exe,,"OneNoteSync.exe --background",FINTECH\a.romero,,,img-sync-cdn.net,
+2026-06-02 14:25:58.902,1,C:\Windows\System32\rundll32.exe,C:\Users\a.romero\AppData\Local\OneNoteSync\OneNoteSync.exe,"rundll32.exe C:\Users\a.romero\AppData\Local\OneNoteSync\version.dll,ExportCleanup",FINTECH\a.romero,,,,
+2026-06-02 14:26:02.112,23,C:\Users\a.romero\AppData\Local\OneNoteSync\OneNoteSync.exe,,"OneNoteSync.exe --background",FINTECH\a.romero,,,C:\Users\a.romero\AppData\Local\Temp\cache.zip,
+2026-06-02 14:26:21.510,12,C:\Windows\System32\reg.exe,C:\Users\a.romero\AppData\Local\OneNoteSync\OneNoteSync.exe,"reg delete HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\RunMRU /va /f",FINTECH\a.romero,,,,

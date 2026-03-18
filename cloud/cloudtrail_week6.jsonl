@@ -1,0 +1,2 @@
+{"eventTime": "2026-06-02T14:27:11Z", "eventSource": "sts.amazonaws.com", "eventName": "AssumeRole", "requestParameters": {"roleArn": "arn:aws:iam::784512309876:role/ci-deploy-prod"}, "userAgent": "aws-cli/2.15", "sourceIPAddress": "198.51.100.77"}
+{"eventTime": "2026-06-02T14:27:48Z", "eventSource": "s3.amazonaws.com", "eventName": "ListBuckets", "sourceIPAddress": "198.51.100.77", "userAgent": "aws-cli/2.15"}

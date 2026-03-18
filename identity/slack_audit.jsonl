@@ -1,0 +1,4 @@
+{"date_create": "2026-06-02T14:28:22Z", "action": "user_login", "actor": {"user": "a.romero"}, "context": {"ip_address": "198.51.100.77", "user_agent": "python-requests/2.31"}, "details": {"auth_mode": "session_cookie"}}
+{"date_create": "2026-06-02T14:28:27Z", "action": "files_list", "actor": {"user": "a.romero"}, "context": {"ip_address": "198.51.100.77", "user_agent": "python-requests/2.31"}, "details": {"channel": "finance-payroll"}}
+{"date_create": "2026-06-02T14:28:44Z", "action": "file_download", "actor": {"user": "a.romero"}, "context": {"ip_address": "198.51.100.77", "user_agent": "python-requests/2.31"}, "details": {"file": "bonus_headcount_q2.xlsx"}}
+{"date_create": "2026-06-02T14:29:18Z", "action": "search_performed", "actor": {"user": "a.romero"}, "context": {"ip_address": "198.51.100.77", "user_agent": "python-requests/2.31"}, "details": {"query": "wire transfer"}}

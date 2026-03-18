@@ -1,0 +1,19 @@
+Mailbox fragment export (displayed in PDT)
+
+[2026-05-06 08:11:22 PDT]
+From: finance@vendor-payments.com
+To: a.romero@fintech.example
+Subject: Updated ACH Instructions
+Thread-ID: 44bc0f0f
+
+Please review the attached payment instruction update before forwarding to AP. Use the secure viewer link inside the PDF if the preview does not load.
+
+[2026-05-06 08:12:04 PDT]
+Attachment saved: ACH_Update.pdf
+
+[2026-05-06 08:13:38 PDT]
+Browser launch noted by Outlook add-in:
+https://okta-finance-secure.com/view?id=8841
+
+[2026-05-06 08:15:02 PDT]
+Message moved from Inbox to Vendor Finance

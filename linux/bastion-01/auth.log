@@ -1,0 +1,5 @@
+Jun  2 10:24:12 bastion-01 sshd[18442]: Accepted publickey for deploy from 10.10.5.27 port 52211 ssh2: RSA SHA256:19:ab:de:44
+Jun  2 10:24:12 bastion-01 sshd[18442]: pam_unix(sshd:session): session opened for user deploy(uid=1002) by (uid=0)
+Jun  2 10:24:29 bastion-01 sudo:  deploy : TTY=pts/3 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/rsync --server -logDtprze.iLsfxCIvu . /var/tmp/.cache/
+Jun  2 10:24:29 bastion-01 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by deploy(uid=1002)
+Jun  2 10:26:45 bastion-01 sshd[18442]: pam_unix(sshd:session): session closed for user deploy

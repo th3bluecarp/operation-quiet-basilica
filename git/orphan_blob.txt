@@ -1,0 +1,4 @@
+okta refresh still works if session cookie + offline_access grant both present
+slack storage usually enough for user_login
+shared_ops / public key material should rotate after Q2 close
+use python-requests UA when talking to cloud APIs

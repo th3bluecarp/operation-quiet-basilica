@@ -1,0 +1,6 @@
+timestamp,src,dst,dport,proto,bytes_out,bytes_in,note
+2026-05-06T15:14:31Z,10.10.8.44,185.199.110.153,443,tcp,2012,189002,exec-ws01 powershell
+2026-06-02T14:22:16Z,10.10.5.27,198.51.100.44,443,tcp,2891,12042,exec-ws01 OneNoteSync
+2026-06-02T14:24:12Z,10.10.5.27,10.20.2.19,22,tcp,482911,12421,ssh to bastion
+2026-06-02T14:26:11Z,198.51.100.77,10.20.2.19,8443,tcp,901,482931,attacker pulls cache.bin
+2026-06-02T14:26:32Z,10.20.2.19,198.51.100.77,443,tcp,482612,931,attacker upload endpoint

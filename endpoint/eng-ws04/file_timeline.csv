@@ -1,0 +1,4 @@
+UtcTime,Path,Action,Process
+2026-06-16 13:12:21,C:\Users\d.chen\Desktop\README_RANSOM.txt,Create,powershell.exe
+2026-06-16 13:14:12,C:\Users\d.chen\Documents\roadmap.xlsx.locked,Rename,powershell.exe
+2026-06-16 13:14:13,C:\Users\d.chen\Documents\budget.csv.locked,Rename,powershell.exe

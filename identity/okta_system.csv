@@ -1,0 +1,9 @@
+published,eventType,actor,clientIp,userAgent,displayMessage,target
+2026-05-06T15:14:08Z,user.session.start,a.romero,198.51.100.44,Chrome/125.0,User signed in,Ana Romero
+2026-05-12T16:05:11Z,application.lifecycle.create,a.romero,198.51.100.44,python-requests/2.31,Application created,Internal Reporting Sync
+2026-05-12T16:05:44Z,application.user_membership.add,a.romero,198.51.100.44,python-requests/2.31,User assigned to application,Internal Reporting Sync
+2026-05-12T16:06:02Z,oauth2.client.create,a.romero,198.51.100.44,python-requests/2.31,OAuth client created,0oa9hiddenclient
+2026-06-02T14:27:14Z,user.session.start,a.romero,198.51.100.77,python-requests/2.31,User session start via token exchange,Ana Romero
+2026-06-02T14:28:10Z,system.oauth2.token.grant,a.romero,198.51.100.77,python-requests/2.31,Access token granted,Slack
+2026-06-02T14:29:04Z,system.oauth2.token.grant,a.romero,198.51.100.77,python-requests/2.31,Access token granted,GitLab
+2026-06-02T14:32:43Z,user.authentication.sso,a.romero,198.51.100.77,python-requests/2.31,SSO to VPN portal,VPN

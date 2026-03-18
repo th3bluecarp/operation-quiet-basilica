@@ -1,0 +1,2 @@
+{"eventTime": "2026-05-18T17:22:11Z", "eventSource": "iam.amazonaws.com", "eventName": "CreateAccessKey", "userIdentity": {"type": "IAMUser", "userName": "backup-sync"}, "sourceIPAddress": "198.51.100.44"}
+{"eventTime": "2026-05-18T17:24:33Z", "eventSource": "iam.amazonaws.com", "eventName": "UpdateAssumeRolePolicy", "requestParameters": {"roleName": "ci-deploy-prod"}, "sourceIPAddress": "198.51.100.44"}

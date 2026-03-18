@@ -1,0 +1,6 @@
+IAM drift summary
+- New IAM user: backup-sync
+- New access key for backup-sync created 2026-05-18
+- Role ci-deploy-prod trust policy changed:
+    added principal arn:aws:iam::784512309876:user/backup-sync
+- No change ticket found in CAB export

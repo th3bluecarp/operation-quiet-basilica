@@ -1,0 +1,14 @@
+OneNoteSync.exe / version.dll memory strings excerpt
+ReflectiveLoader
+CryptUnprotectData
+sqlite3_prepare_v2
+AppData\Local\Google\Chrome\User Data\Default\Network\Cookies
+AppData\Local\Google\Chrome\User Data\Local State
+AppData\Roaming\Slack\storage
+api/v1/token
+okta-session
+offline_access
+id_rsa
+bastion-01
+upload
+stage-ok

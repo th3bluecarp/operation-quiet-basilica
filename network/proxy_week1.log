@@ -1,0 +1,2 @@
+2026-05-06T15:14:31Z 10.10.8.44 GET https://scripts.micro-update.com/sync.txt 200 bytes_in=1432 ua=PowerShell/5.1
+2026-05-06T15:14:33Z 10.10.8.44 GET https://scripts.micro-update.com/payload.bin 200 bytes_in=188401 ua=PowerShell/5.1

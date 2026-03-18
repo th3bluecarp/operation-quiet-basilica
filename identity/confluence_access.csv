@@ -1,0 +1,3 @@
+timestamp,user,ip,resource,action
+2026-05-18T17:11:22Z,a.romero,198.51.100.44,/display/ENG/Bastion+Usage,view
+2026-05-18T17:11:29Z,a.romero,198.51.100.44,/display/ENG/Deploy+Key+Rotation,view

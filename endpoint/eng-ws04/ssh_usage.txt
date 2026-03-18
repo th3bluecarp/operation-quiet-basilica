@@ -1,0 +1,6 @@
+SSH client notes for d.chen
+- Typical bastion usage from eng-ws04
+- ~/.ssh/id_rsa present
+- known_hosts contains bastion-01
+
+No evidence in this bundle that eng-ws04 was the origin of the 2026-06-02 exfil chain.

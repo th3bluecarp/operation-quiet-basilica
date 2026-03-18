@@ -1,0 +1,7 @@
+concurrent = 2
+[[runners]]
+  name = "runner-02-prod"
+  url = "https://gitlab.fintech.example"
+  token = "REDACTED"
+  executor = "docker"
+  environment = ["AWS_PROFILE=ci-prod"]

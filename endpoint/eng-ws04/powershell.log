@@ -1,0 +1,9 @@
+PowerShell ScriptBlock logging (selected)
+2026-06-16 13:11:09 UTC
+Start-Process vssadmin.exe -ArgumentList "delete shadows /all /quiet"
+
+2026-06-16 13:12:21 UTC
+Set-Content -Path C:\Users\d.chen\Desktop\README_RANSOM.txt -Value "test"
+
+2026-06-16 13:14:12 UTC
+Get-ChildItem C:\Users\d.chen\Documents | Rename-Item -NewName { $_.Name + ".locked" }

