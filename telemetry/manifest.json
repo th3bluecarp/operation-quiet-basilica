@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-08-04T23:49:10.545Z",
+  "deterministic_seed": 1265794450,
+  "coverage": {
+    "start": "2026-05-02T00:00:00.000Z",
+    "end": "2026-05-09T00:00:00.000Z"
+  },
+  "record_counts": {
+    "identity": 2029,
+    "proxy": 8029,
+    "cloud": 3245,
+    "dns": 5762,
+    "endpoint": 1421
+  },
+  "note": "Fictional deterministic background telemetry; scenario evidence remains in source-specific directories."
+}
